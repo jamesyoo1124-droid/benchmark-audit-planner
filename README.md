@@ -1,6 +1,10 @@
 # How many answer keys should we review before reporting a benchmark winner?
 
-Open [the calculator](index.html) in a browser. It estimates the review workload for a fixed exact-match comparison and computes the minimum uniform sample size under each of three review assumptions. Your predictions stay on your device. No account or installation is needed.
+[Open the live calculator](https://jamesyoo1124-droid.github.io/benchmark-audit-planner/) · [Example CSV](https://jamesyoo1124-droid.github.io/benchmark-audit-planner/example.csv)
+
+For offline use, save [index.html](index.html) and open it in a browser.
+
+The calculator estimates the review workload for a fixed exact-match comparison and computes the minimum uniform sample size under each of three review assumptions. Your predictions stay on your device. No account or installation is needed.
 
 **Try it in one minute.** Choose GSM8K and leave the risk limit at 5%. Under perfect detection, 164 of the 211 active keys suffice. Reviewing 163 exceeds the limit. The minimum rises to 172 under the 99% per-error detection assumption and to 206 if one missed error is allowed per sample. These are planned numbers of distinct keys.
 
@@ -19,6 +23,8 @@ The risk limit bounds the unconditional chance of releasing a false claim under 
 The calculator does not select rows, establish reviewer accuracy or optimize stratified quotas. Its stratified comparison numbers come from Table 2 of the paper. The uniform counts are recomputed locally.
 
 ## Reproduction and feedback
+
+[Share feedback on GitHub](https://github.com/jamesyoo1124-droid/benchmark-audit-planner/issues). Please post only information you are comfortable sharing publicly.
 
 If you try the method, an independently calculated count, discrepancy or workflow constraint would be useful. Please omit private records. The version, active row count, reversal size, risk limit and assumed detection model usually suffice.
 
